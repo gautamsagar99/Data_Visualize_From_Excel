@@ -1,0 +1,5 @@
+{
+  "name": "InsightGenius",
+  "description": "Upload any Excel or CSV file to instantly generate interactive charts, identify trends, and receive AI-powered deep insights.",
+  "requestFramePermissions": []
+}
